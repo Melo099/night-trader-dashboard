@@ -9,11 +9,6 @@
   "trades": [],
   "activities": [
     {
-      "time": "2026-11-11T07:30:56.525603+00:00",
-      "message": "Pr\u00fcfe Marktdaten f\u00fcr SOL",
-      "symbol": "SOL"
-    },
-    {
       "time": "2026-11-11T07:30:57.678507+00:00",
       "message": "Pr\u00fcfe Marktdaten f\u00fcr LTC",
       "symbol": "LTC"
@@ -507,7 +502,12 @@
       "time": "2026-12-01T20:21:34.724630+00:00",
       "message": "Bot gestartet \u2013 Kontostand: 100.0 EUR",
       "symbol": null
+    },
+    {
+      "time": "2026-12-02T08:46:38.696781+00:00",
+      "message": "Bot gestartet \u2013 Kontostand: 100.0 EUR",
+      "symbol": null
     }
   ],
-  "updated_at": "2026-12-01T20:21:34.832494+00:00"
+  "updated_at": "2026-12-02T08:46:39.110135+00:00"
 }
