@@ -9,11 +9,6 @@
   "trades": [],
   "activities": [
     {
-      "time": "2026-11-11T07:31:00.112690+00:00",
-      "message": "Ich warte noch auf eine gute Gelegenheit zum Kaufen.",
-      "symbol": "SOL"
-    },
-    {
       "time": "2026-11-11T07:31:00.113343+00:00",
       "message": "Ich warte noch auf eine gute Gelegenheit zum Kaufen.",
       "symbol": "LTC"
@@ -507,7 +502,12 @@
       "time": "2026-12-04T07:43:44.711624+00:00",
       "message": "Bot gestartet \u2013 Kontostand: 100.0 EUR",
       "symbol": null
+    },
+    {
+      "time": "2026-12-04T19:26:12.317740+00:00",
+      "message": "Bot gestartet \u2013 Kontostand: 100.0 EUR",
+      "symbol": null
     }
   ],
-  "updated_at": "2026-12-04T07:43:44.885908+00:00"
+  "updated_at": "2026-12-04T19:26:12.452220+00:00"
 }
